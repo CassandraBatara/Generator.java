@@ -1,0 +1,29 @@
+public class StudentGradeReport{
+ public static void main(String[]args) {
+  //Student information
+String studentName= "Cassandra Mhiell Batara";
+int gradeLevel = 10;
+String Section = "St. Catherine of Siena";
+
+//Three Subjects and their grade
+String subject1 = "English";
+double grade1 = 93;
+
+string subject2 = "ICT" ;
+double grade2 = 90 ;
+
+string subject3 = "TLE" ;
+double grade3 = 92 ;
+
+//Calculate total and average
+double total = grade1 + grade2 + grade3;
+double average = total/3;
+
+//display the report
+System.out.println("-----------------------");
+System.out.println("    STUDENT GRADE REPORT    ");
+System.out.println("Student Name:" + studentName);
+System.out.println("Grade Level:" + gradeLevel);
+System.out.println("Section   :" + section);
+System.out.println();
+Syste,.out.println(subject1 + "     :" + grade 1)
